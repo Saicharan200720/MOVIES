@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Analytics | CineMatch{% endblock %}{% block content %}
+<section class="hero"><div class="eyebrow">Catalogue insights</div><h1>Movie <span style="color:#ff7777">analytics.</span></h1><p>A quick summary of the locally stored movie dataset.</p></section>
+<div class="stats"><div class="stat"><span>Total movies</span><strong>{{ total }}</strong></div><div class="stat"><span>Genres represented</span><strong>{{ genre_counts|length }}</strong></div><div class="stat"><span>Average rating</span><strong>{{ average }} / 10</strong></div></div>
+{% if chart_exists %}<div class="section-head"><h2>Movies by genre</h2></div><div class="panel"><img src="{{ url_for('static',filename='genre_chart.png') }}?v={{ total }}" alt="Bar chart showing movie counts by genre" style="width:100%;max-width:850px"></div>{% endif %}
+<div class="section-head"><h2>Top rated movies</h2></div><div class="grid">{% for m in top %}<div class="movie-card"><span class="tag">{{ m.genre }}</span><h3>{{ m.title }}</h3><div class="meta"><span>{{ m.year }}</span><span class="rating">★ {{ m.rating }}</span></div></div>{% endfor %}</div>{% endblock %}

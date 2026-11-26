@@ -1,0 +1,37 @@
+id,title,genre,year,rating,duration,description,language
+1,Inception,Sci-Fi,2010,8.8,148,A skilled thief enters dreams to steal secrets and is offered a chance to erase his past.,English
+2,Interstellar,Sci-Fi,2014,8.7,169,Explorers travel beyond this galaxy to discover whether mankind has a future among the stars.,English
+3,The Matrix,Sci-Fi,1999,8.7,136,A computer hacker discovers the truth about reality and joins a rebellion against machines.,English
+4,Dune,Sci-Fi,2021,8.0,155,A gifted young man travels to a dangerous desert planet tied to his destiny.,English
+5,The Dark Knight,Action,2008,9.0,152,Batman faces a criminal mastermind who plunges Gotham into chaos.,English
+6,Mad Max: Fury Road,Action,2015,8.1,120,A road warrior joins a daring escape across a post-apocalyptic wasteland.,English
+7,John Wick,Action,2014,7.4,101,A retired assassin returns to the criminal underworld after a personal loss.,English
+8,Gladiator,Action,2000,8.5,155,A betrayed Roman general fights his way through the arena for justice.,English
+9,The Shawshank Redemption,Drama,1994,9.3,142,Two prisoners build an enduring friendship while holding on to hope.,English
+10,Forrest Gump,Drama,1994,8.8,142,A kind-hearted man unexpectedly influences several defining moments in history.,English
+11,The Pursuit of Happyness,Drama,2006,8.0,117,A father struggles through hardship while pursuing a better life for his son.,English
+12,A Beautiful Mind,Drama,2001,8.2,135,"A brilliant mathematician navigates achievement, relationships, and personal challenges.",English
+13,The Hangover,Comedy,2009,7.7,100,Three friends retrace a wild night in Las Vegas to find the missing groom.,English
+14,Home Alone,Comedy,1990,7.7,103,A young boy protects his home from two burglars during the holidays.,English
+15,3 Idiots,Comedy,2009,8.4,170,"Three engineering students challenge pressure, expectations, and conventional education.",Hindi
+16,The Grand Budapest Hotel,Comedy,2014,8.1,99,A hotel concierge and his protégé become involved in a colorful adventure.,English
+17,The Conjuring,Horror,2013,7.5,112,Paranormal investigators help a family facing disturbing events in their farmhouse.,English
+18,Get Out,Horror,2017,7.8,104,A weekend visit turns unsettling as a young man uncovers a disturbing secret.,English
+19,A Quiet Place,Horror,2018,7.5,90,A family must live in silence to survive creatures that hunt by sound.,English
+20,The Shining,Horror,1980,8.4,146,A winter caretaker and his family face terrifying events in an isolated hotel.,English
+21,Titanic,Romance,1997,7.9,195,Two young people from different backgrounds fall in love aboard a famous ocean liner.,English
+22,The Notebook,Romance,2004,7.8,123,A lifelong love story unfolds through memories and changing circumstances.,English
+23,La La Land,Romance,2016,8.0,128,An aspiring actor and a jazz musician pursue dreams while falling in love.,English
+24,Before Sunrise,Romance,1995,8.1,101,Two strangers spend one night walking and talking through Vienna.,English
+25,The Lion King,Animation,1994,8.5,88,A young lion learns responsibility and returns to reclaim his place in the circle of life.,English
+26,Coco,Animation,2017,8.4,105,A music-loving boy enters the Land of the Dead to uncover his family history.,English
+27,Spirited Away,Animation,2001,8.6,125,A young girl enters a mysterious spirit world and searches for a way home.,Japanese
+28,Inside Out,Animation,2015,8.1,95,Personified emotions help a young girl adapt to a major life change.,English
+29,Drishyam,Thriller,2013,8.2,160,A father uses intelligence and careful planning to protect his family.,Malayalam
+30,Prisoners,Thriller,2013,8.2,153,A desperate search for two missing children pushes a father to his limits.,English
+31,Gone Girl,Thriller,2014,8.1,149,A disappearance investigation reveals a complicated marriage and hidden truths.,English
+32,Shutter Island,Thriller,2010,8.2,138,A US marshal investigates a disappearance at a remote psychiatric facility.,English
+33,The Martian,Adventure,2015,8.0,144,An astronaut stranded on Mars works to survive until rescue arrives.,English
+34,Life of Pi,Adventure,2012,7.9,127,A teenager survives at sea in a lifeboat with a Bengal tiger.,English
+35,Jumanji: Welcome to the Jungle,Adventure,2017,6.9,119,Four teenagers enter a video game and must complete its dangerous quest.,English
+36,Jurassic Park,Adventure,1993,8.2,127,Visitors explore a dinosaur theme park where security systems fail.,English

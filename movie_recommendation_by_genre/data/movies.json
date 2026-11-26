@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 8.8,
+    "duration": 148,
+    "description": "A skilled thief enters dreams to steal secrets and is offered a chance to erase his past.",
+    "language": "English"
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8.7,
+    "duration": 169,
+    "description": "Explorers travel beyond this galaxy to discover whether mankind has a future among the stars.",
+    "language": "English"
+  },
+  {
+    "id": 3,
+    "title": "The Matrix",
+    "genre": "Sci-Fi",
+    "year": 1999,
+    "rating": 8.7,
+    "duration": 136,
+    "description": "A computer hacker discovers the truth about reality and joins a rebellion against machines.",
+    "language": "English"
+  },
+  {
+    "id": 4,
+    "title": "Dune",
+    "genre": "Sci-Fi",
+    "year": 2021,
+    "rating": 8.0,
+    "duration": 155,
+    "description": "A gifted young man travels to a dangerous desert planet tied to his destiny.",
+    "language": "English"
+  },
+  {
+    "id": 5,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9.0,
+    "duration": 152,
+    "description": "Batman faces a criminal mastermind who plunges Gotham into chaos.",
+    "language": "English"
+  },
+  {
+    "id": 6,
+    "title": "Mad Max: Fury Road",
+    "genre": "Action",
+    "year": 2015,
+    "rating": 8.1,
+    "duration": 120,
+    "description": "A road warrior joins a daring escape across a post-apocalyptic wasteland.",
+    "language": "English"
+  },
+  {
+    "id": 7,
+    "title": "John Wick",
+    "genre": "Action",
+    "year": 2014,
+    "rating": 7.4,
+    "duration": 101,
+    "description": "A retired assassin returns to the criminal underworld after a personal loss.",
+    "language": "English"
+  },
+  {
+    "id": 8,
+    "title": "Gladiator",
+    "genre": "Action",
+    "year": 2000,
+    "rating": 8.5,
+    "duration": 155,
+    "description": "A betrayed Roman general fights his way through the arena for justice.",
+    "language": "English"
+  },
+  {
+    "id": 9,
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 9.3,
+    "duration": 142,
+    "description": "Two prisoners build an enduring friendship while holding on to hope.",
+    "language": "English"
+  },
+  {
+    "id": 10,
+    "title": "Forrest Gump",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 8.8,
+    "duration": 142,
+    "description": "A kind-hearted man unexpectedly influences several defining moments in history.",
+    "language": "English"
+  },
+  {
+    "id": 11,
+    "title": "The Pursuit of Happyness",
+    "genre": "Drama",
+    "year": 2006,
+    "rating": 8.0,
+    "duration": 117,
+    "description": "A father struggles through hardship while pursuing a better life for his son.",
+    "language": "English"
+  },
+  {
+    "id": 12,
+    "title": "A Beautiful Mind",
+    "genre": "Drama",
+    "year": 2001,
+    "rating": 8.2,
+    "duration": 135,
+    "description": "A brilliant mathematician navigates achievement, relationships, and personal challenges.",
+    "language": "English"
+  },
+  {
+    "id": 13,
+    "title": "The Hangover",
+    "genre": "Comedy",
+    "year": 2009,
+    "rating": 7.7,
+    "duration": 100,
+    "description": "Three friends retrace a wild night in Las Vegas to find the missing groom.",
+    "language": "English"
+  },
+  {
+    "id": 14,
+    "title": "Home Alone",
+    "genre": "Comedy",
+    "year": 1990,
+    "rating": 7.7,
+    "duration": 103,
+    "description": "A young boy protects his home from two burglars during the holidays.",
+    "language": "English"
+  },
+  {
+    "id": 15,
+    "title": "3 Idiots",
+    "genre": "Comedy",
+    "year": 2009,
+    "rating": 8.4,
+    "duration": 170,
+    "description": "Three engineering students challenge pressure, expectations, and conventional education.",
+    "language": "Hindi"
+  },
+  {
+    "id": 16,
+    "title": "The Grand Budapest Hotel",
+    "genre": "Comedy",
+    "year": 2014,
+    "rating": 8.1,
+    "duration": 99,
+    "description": "A hotel concierge and his protégé become involved in a colorful adventure.",
+    "language": "English"
+  },
+  {
+    "id": 17,
+    "title": "The Conjuring",
+    "genre": "Horror",
+    "year": 2013,
+    "rating": 7.5,
+    "duration": 112,
+    "description": "Paranormal investigators help a family facing disturbing events in their farmhouse.",
+    "language": "English"
+  },
+  {
+    "id": 18,
+    "title": "Get Out",
+    "genre": "Horror",
+    "year": 2017,
+    "rating": 7.8,
+    "duration": 104,
+    "description": "A weekend visit turns unsettling as a young man uncovers a disturbing secret.",
+    "language": "English"
+  },
+  {
+    "id": 19,
+    "title": "A Quiet Place",
+    "genre": "Horror",
+    "year": 2018,
+    "rating": 7.5,
+    "duration": 90,
+    "description": "A family must live in silence to survive creatures that hunt by sound.",
+    "language": "English"
+  },
+  {
+    "id": 20,
+    "title": "The Shining",
+    "genre": "Horror",
+    "year": 1980,
+    "rating": 8.4,
+    "duration": 146,
+    "description": "A winter caretaker and his family face terrifying events in an isolated hotel.",
+    "language": "English"
+  },
+  {
+    "id": 21,
+    "title": "Titanic",
+    "genre": "Romance",
+    "year": 1997,
+    "rating": 7.9,
+    "duration": 195,
+    "description": "Two young people from different backgrounds fall in love aboard a famous ocean liner.",
+    "language": "English"
+  },
+  {
+    "id": 22,
+    "title": "The Notebook",
+    "genre": "Romance",
+    "year": 2004,
+    "rating": 7.8,
+    "duration": 123,
+    "description": "A lifelong love story unfolds through memories and changing circumstances.",
+    "language": "English"
+  },
+  {
+    "id": 23,
+    "title": "La La Land",
+    "genre": "Romance",
+    "year": 2016,
+    "rating": 8.0,
+    "duration": 128,
+    "description": "An aspiring actor and a jazz musician pursue dreams while falling in love.",
+    "language": "English"
+  },
+  {
+    "id": 24,
+    "title": "Before Sunrise",
+    "genre": "Romance",
+    "year": 1995,
+    "rating": 8.1,
+    "duration": 101,
+    "description": "Two strangers spend one night walking and talking through Vienna.",
+    "language": "English"
+  },
+  {
+    "id": 25,
+    "title": "The Lion King",
+    "genre": "Animation",
+    "year": 1994,
+    "rating": 8.5,
+    "duration": 88,
+    "description": "A young lion learns responsibility and returns to reclaim his place in the circle of life.",
+    "language": "English"
+  },
+  {
+    "id": 26,
+    "title": "Coco",
+    "genre": "Animation",
+    "year": 2017,
+    "rating": 8.4,
+    "duration": 105,
+    "description": "A music-loving boy enters the Land of the Dead to uncover his family history.",
+    "language": "English"
+  },
+  {
+    "id": 27,
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "year": 2001,
+    "rating": 8.6,
+    "duration": 125,
+    "description": "A young girl enters a mysterious spirit world and searches for a way home.",
+    "language": "Japanese"
+  },
+  {
+    "id": 28,
+    "title": "Inside Out",
+    "genre": "Animation",
+    "year": 2015,
+    "rating": 8.1,
+    "duration": 95,
+    "description": "Personified emotions help a young girl adapt to a major life change.",
+    "language": "English"
+  },
+  {
+    "id": 29,
+    "title": "Drishyam",
+    "genre": "Thriller",
+    "year": 2013,
+    "rating": 8.2,
+    "duration": 160,
+    "description": "A father uses intelligence and careful planning to protect his family.",
+    "language": "Malayalam"
+  },
+  {
+    "id": 30,
+    "title": "Prisoners",
+    "genre": "Thriller",
+    "year": 2013,
+    "rating": 8.2,
+    "duration": 153,
+    "description": "A desperate search for two missing children pushes a father to his limits.",
+    "language": "English"
+  },
+  {
+    "id": 31,
+    "title": "Gone Girl",
+    "genre": "Thriller",
+    "year": 2014,
+    "rating": 8.1,
+    "duration": 149,
+    "description": "A disappearance investigation reveals a complicated marriage and hidden truths.",
+    "language": "English"
+  },
+  {
+    "id": 32,
+    "title": "Shutter Island",
+    "genre": "Thriller",
+    "year": 2010,
+    "rating": 8.2,
+    "duration": 138,
+    "description": "A US marshal investigates a disappearance at a remote psychiatric facility.",
+    "language": "English"
+  },
+  {
+    "id": 33,
+    "title": "The Martian",
+    "genre": "Adventure",
+    "year": 2015,
+    "rating": 8.0,
+    "duration": 144,
+    "description": "An astronaut stranded on Mars works to survive until rescue arrives.",
+    "language": "English"
+  },
+  {
+    "id": 34,
+    "title": "Life of Pi",
+    "genre": "Adventure",
+    "year": 2012,
+    "rating": 7.9,
+    "duration": 127,
+    "description": "A teenager survives at sea in a lifeboat with a Bengal tiger.",
+    "language": "English"
+  },
+  {
+    "id": 35,
+    "title": "Jumanji: Welcome to the Jungle",
+    "genre": "Adventure",
+    "year": 2017,
+    "rating": 6.9,
+    "duration": 119,
+    "description": "Four teenagers enter a video game and must complete its dangerous quest.",
+    "language": "English"
+  },
+  {
+    "id": 36,
+    "title": "Jurassic Park",
+    "genre": "Adventure",
+    "year": 1993,
+    "rating": 8.2,
+    "duration": 127,
+    "description": "Visitors explore a dinosaur theme park where security systems fail.",
+    "language": "English"
+  }
+]
